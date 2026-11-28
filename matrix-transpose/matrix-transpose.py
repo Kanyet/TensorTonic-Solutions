@@ -22,5 +22,5 @@ def matrix_transpose(A: list) -> np.ndarray:
 
     for i in range(m):
         for j in range(n):
-            result[j][i] = A[i][j]
+            result[j,i] = A[i][j]
     return result
